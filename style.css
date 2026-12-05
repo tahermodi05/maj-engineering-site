@@ -401,3 +401,22 @@ html[lang=ta] h2{letter-spacing:0;font-weight:600}
 .map{filter:grayscale(1) invert(.92) contrast(.9) sepia(.35) hue-rotate(5deg) saturate(1.4)}
 img.pc-img,img.gal-main,img.hero-img{animation:imgin .4s ease both}
 @keyframes imgin{from{opacity:0}to{opacity:1}}
+
+/* font test: only used when the switcher sets a class */
+@font-face{font-family:"T-Inter";src:url(/fonts/inter-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"T-Inter";src:url(/fonts/inter-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"T-Inter";src:url(/fonts/inter-latin-800-normal.woff2) format("woff2");font-weight:800;font-display:swap}
+html.fx-inter{--f:"T-Inter","Anek Tamil",system-ui,sans-serif;--h:"T-Inter","Anek Tamil",system-ui,sans-serif}
+@font-face{font-family:"T-Atkinson Hyperlegible Next";src:url(/fonts/atkinson-hyperlegible-next-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"T-Atkinson Hyperlegible Next";src:url(/fonts/atkinson-hyperlegible-next-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"T-Atkinson Hyperlegible Next";src:url(/fonts/atkinson-hyperlegible-next-latin-800-normal.woff2) format("woff2");font-weight:800;font-display:swap}
+html.fx-atk{--f:"T-Atkinson Hyperlegible Next","Anek Tamil",system-ui,sans-serif;--h:"T-Atkinson Hyperlegible Next","Anek Tamil",system-ui,sans-serif}
+@font-face{font-family:"T-Manrope";src:url(/fonts/manrope-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"T-Manrope";src:url(/fonts/manrope-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"T-Manrope";src:url(/fonts/manrope-latin-800-normal.woff2) format("woff2");font-weight:800;font-display:swap}
+html.fx-manrope{--f:"T-Manrope","Anek Tamil",system-ui,sans-serif;--h:"T-Manrope","Anek Tamil",system-ui,sans-serif}
+@font-face{font-family:"T-Geist";src:url(/fonts/geist-sans-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"T-Geist";src:url(/fonts/geist-sans-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"T-Geist";src:url(/fonts/geist-sans-latin-800-normal.woff2) format("woff2");font-weight:800;font-display:swap}
+html.fx-geist{--f:"T-Geist","Anek Tamil",system-ui,sans-serif;--h:"T-Geist","Anek Tamil",system-ui,sans-serif}
+.fxbar{position:fixed;left:0;right:0;top:0;z-index:99999;display:flex;gap:.4rem;flex-wrap:wrap;align-items:center;justify-content:center;padding:.5rem;background:#FFD60A;color:#111;font:600 14px system-ui,sans-serif}.fxbar button{border:2px solid #111;background:#fff;color:#111;border-radius:6px;padding:.4rem .7rem;font:600 14px system-ui,sans-serif;cursor:pointer}.fxbar button[aria-pressed=true]{background:#111;color:#fff}body.fxon{padding-top:4.2rem}

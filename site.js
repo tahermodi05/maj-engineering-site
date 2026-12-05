@@ -120,3 +120,12 @@
   if(xp){if(reduce){xp.style.setProperty('--p',1);}else{var tick=0,f=function(){tick=0;var r=xp.getBoundingClientRect(),h=innerHeight,p=(h-r.top)/(h*0.6);p=Math.max(0,Math.min(1,p));xp.style.setProperty('--p',p.toFixed(3));};
     addEventListener('scroll',function(){if(!tick)tick=requestAnimationFrame(f);},{passive:true});f();}}
 })();
+
+;(function(){var q=new URLSearchParams(location.search);if(q.get('fonttest')==='1')localStorage.setItem('majFontTest','1');if(q.get('fonttest')==='0'){localStorage.removeItem('majFontTest');localStorage.removeItem('majFont');}
+if(localStorage.getItem('majFontTest')!=='1')return;
+var L=[['inter','1. Inter'],['manrope','2. Manrope'],['geist','3. Geist'],['atk','4. Atkinson'],['','Current']];
+var cur=localStorage.getItem('majFont')||'inter';
+function set(k){document.documentElement.className=document.documentElement.className.replace(/\bfx-\S+/g,'').trim();if(k)document.documentElement.classList.add('fx-'+k);localStorage.setItem('majFont',k);[].forEach.call(bar.querySelectorAll('button'),function(b){b.setAttribute('aria-pressed',b.dataset.k===k?'true':'false');});}
+var bar=document.createElement('div');bar.className='fxbar';bar.innerHTML='<span>Font test:</span>';
+L.forEach(function(x){var b=document.createElement('button');b.textContent=x[1];b.dataset.k=x[0];b.onclick=function(){set(x[0]);};bar.appendChild(b);});
+document.body.insertBefore(bar,document.body.firstChild);document.body.classList.add('fxon');set(cur);})();
