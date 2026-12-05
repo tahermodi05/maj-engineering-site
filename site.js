@@ -15,19 +15,36 @@
   var menu=document.querySelector('.menu');
   if(menu)document.addEventListener('click',function(e){if(menu.open&&!menu.contains(e.target))menu.open=false;});
   function badge(n){var b=document.querySelector('.nav-list');if(!b)return;b.hidden=!n;b.querySelector('b').textContent=n;}
-  try{badge(JSON.parse(sessionStorage.getItem('majSlip')||'[]').reduce(function(a,it){return a+it.q;},0));}catch(e){}
+  try{badge(JSON.parse(localStorage.getItem('majSlip')||'[]').reduce(function(a,it){return a+it.q;},0));}catch(e){}
   /* 3D viewer: hide the "Drag to turn" sign after the first touch */
   document.querySelectorAll('.viewer').forEach(function(v){v.addEventListener('pointerdown',function(){v.classList.add('used');},{once:true});});
   /* product cards: tap anywhere on the card to open the product */
   document.querySelectorAll('.cards li').forEach(function(li){var a=li.querySelector('.c-img');li.addEventListener('click',function(e){if(!e.target.closest('a,button'))location.href=a.href;});});
+
+  /* v11: add to list from any card, kept between visits */
+  function stored(){try{return JSON.parse(localStorage.getItem('majSlip')||'[]');}catch(e){return [];}}
+  document.querySelectorAll('.pc-add').forEach(function(b){b.addEventListener('click',function(e){
+    if(document.getElementById('slip-form'))return; /* home page: normal link adds it to the list */
+    e.preventDefault();var k=b.dataset.add,it=stored(),f=it.filter(function(x){return x.k===k;})[0];
+    if(f)f.q+=1;else it.push({k:k,q:1});try{localStorage.setItem('majSlip',JSON.stringify(it));}catch(err){}
+    badge(it.reduce(function(a,x){return a+x.q;},0));b.textContent='Added to list';b.classList.add('done');
+    var li=b.closest('.pc');if(li&&!reduce){li.classList.remove('shake');void li.offsetWidth;li.classList.add('shake');}
+  });});
+  /* v11: live shop status, Chennai time (Mon to Sat, 10 am to 8 pm) */
+  var st=document.querySelector('[data-status]');
+  if(st){try{var parts=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Kolkata',weekday:'short',hour:'numeric',hour12:false}).formatToParts(new Date());
+    var wd=parts.filter(function(x){return x.type==='weekday';})[0].value,h=+parts.filter(function(x){return x.type==='hour';})[0].value%24;
+    var open=wd!=='Sun'&&h>=10&&h<20;
+    st.textContent=open?'Open now · closes 8 pm':(wd==='Sun'||(wd==='Sat'&&h>=20)?'Closed now · opens Monday 10 am':(h<10?'Closed now · opens 10 am':'Closed now · opens 10 am tomorrow'));
+    st.classList.add(open?'is-open':'is-closed');}catch(e){}}
   /* enquiry list */
   var form=document.getElementById('slip-form');if(!form)return;
   var data=JSON.parse(document.getElementById('slip-data').textContent);
   var $=function(id){return document.getElementById(id);};
   var lines=$('slip-lines'),send=$('slip-send'),qo=$('sf-q'),sel=$('sf-m'),slip=document.querySelector('.slip');
   var items=[],qty=1;
-  try{items=JSON.parse(sessionStorage.getItem('majSlip')||'[]');}catch(e){}
-  function save(){try{sessionStorage.setItem('majSlip',JSON.stringify(items));}catch(e){}badge(items.reduce(function(a,it){return a+it.q;},0));}
+  try{items=JSON.parse(localStorage.getItem('majSlip')||'[]');}catch(e){}
+  function save(){try{localStorage.setItem('majSlip',JSON.stringify(items));}catch(e){}badge(items.reduce(function(a,it){return a+it.q;},0));}
   function esc(s){return s.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
   function render(){
     lines.innerHTML=items.length?items.map(function(it,i){var d=data[it.k];return '<li><span class="sl-n">'+esc(d[0])+'</span><span class="sl-q">× '+it.q+'</span><button type="button" class="sl-x" data-i="'+i+'" aria-label="Remove '+esc(d[0])+'">Remove</button><span class="sl-p">'+(d[1]?d[1]+' each':'Call for price')+'</span></li>';}).join(''):'<li class="slip-empty">Nothing added yet. Choose a machine and press "Add to list".</li>';

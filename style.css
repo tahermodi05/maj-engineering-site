@@ -300,3 +300,26 @@ main a:not(.btn):hover{text-decoration-color:var(--yellow)}
 .ticks li::before{background:var(--yellow)}
 .spec,.ix ul,.steps li{border-top-color:var(--yellow)}
 .noimg{background:var(--photo)}
+
+/* ---- v11 additions ---- */
+.code{font:500 .72rem/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.08em;color:var(--yellow);margin:0 0 .4rem;text-transform:uppercase}
+.cats .pc-a{gap:.25rem}
+.cats .pc-n{font-size:1.2rem}
+.cats .pc-p{font:500 .85rem/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--muted)}
+.pc{position:relative;display:flex;flex-direction:column}
+.pc-add{align-self:flex-start;margin-top:.5rem;min-height:40px;display:inline-flex;align-items:center;padding:0 .8rem;border:1px solid var(--line2);border-radius:var(--r);font-weight:600;font-size:.9rem;color:var(--yellow);text-decoration:none!important}
+.pc-add:hover{border-color:var(--yellow)}
+.pc-add.done{color:var(--ink);border-color:var(--green)}
+@keyframes vib{0%,100%{transform:translate(0,0)}20%{transform:translate(-2px,1px)}40%{transform:translate(2px,-1px)}60%{transform:translate(-2px,0)}80%{transform:translate(1px,1px)}}
+.pc-a:hover .pc-img,.pc.shake .pc-img{animation:vib .2s linear 1}
+.status.is-open{color:#4CD07D}.status.is-closed{color:var(--muted)}
+.reviews{margin-top:1.4rem;padding-top:1rem;border-top:1px solid var(--line)}
+.rv-h{font-size:.82rem;color:var(--muted);margin:0 0 .4rem}
+.trust{display:grid;gap:.6rem;margin-top:2.4rem;padding-top:1.4rem;border-top:1px solid var(--yellow)}
+.trust p{margin:0;color:var(--ink2)}
+.trust b{display:inline-block;min-width:9.5rem;font:500 .75rem/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--yellow)}
+.spec{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.9rem;font-variant-numeric:tabular-nums}
+.slip-empty svg{display:block;width:48px;height:32px;margin-bottom:.5rem;fill:none;stroke:var(--yellow);stroke-width:1.5}
+.ft{padding-bottom:0;overflow:hidden}
+.ft-mark{font-family:var(--h);font-size:clamp(5rem,26vw,22rem);line-height:.8;margin:2rem 0 -.08em;text-align:center;color:#1F1F1D;letter-spacing:-.02em;user-select:none}
+.hero{background-image:linear-gradient(rgba(242,194,0,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(242,194,0,.05) 1px,transparent 1px);background-size:32px 32px}
