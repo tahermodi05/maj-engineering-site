@@ -259,5 +259,44 @@ main a:not(.btn):hover{text-decoration-color:var(--ink)}
 }
 @media (min-width:1100px){.grid{grid-template-columns:repeat(4,1fr)}}
 
-/* v9: real product photos are shown whole, never cropped */
-img.ph-img{object-fit:contain;background:#E9EAE6}
+/* v10 theme: Option F, black and yellow. Marcellus headings, Outfit text. Green only for WhatsApp. */
+@font-face{font-family:"Marcellus";src:url(/fonts/marcellus-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Outfit";src:url(/fonts/outfit-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Outfit";src:url(/fonts/outfit-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{
+  --bg:#121212; --white:#1C1C1B; --ink:#F4F2EA; --ink2:#D9D6C9; --muted:#A8A596; --line:#33322E; --line2:#4A4840;
+  --green:#1F8F4F; --yellow:#F2C200; --photo:#242422;
+  --f:"Outfit",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --h:"Marcellus",Georgia,serif;
+}
+body{font-family:var(--f)}
+h1,h2,h3,.logo b,.ft-name,.pc-n,.ix-n,.price-v{font-family:var(--h);font-weight:400}
+h1{letter-spacing:-.01em;line-height:1.08;font-size:clamp(2.1rem,6.2vw,3.9rem)}
+h2{letter-spacing:-.005em}
+.hero h1::after,.cat-head h1::after{content:"";display:block;width:56px;height:4px;background:var(--yellow);margin-top:.9rem}
+.hd{border-bottom:3px solid var(--yellow)}
+.logo b{font-size:1.35rem;box-shadow:inset 0 -3px 0 var(--yellow)}
+.menu-list{box-shadow:0 20px 30px -20px rgba(0,0,0,.8)}
+.skip{background:var(--yellow);color:#241A16}
+:focus-visible{outline-color:var(--yellow)}
+.btn-ink{background:var(--yellow);color:#241A16}.btn-ink:hover{background:#FFD21A}
+.btn-line,.btn-call{color:var(--yellow);border-color:var(--yellow)}
+.btn-line:hover,.btn-call:hover{background:var(--yellow);color:#241A16}
+.btn-wa:hover{background:#17773F}
+.nav-list b{background:#fff;color:#17773F}
+.ft{background:#0A0A0A;border-top:3px solid var(--yellow);color:#B9B6A8}
+.ft a{color:#F4F2EA}.ft-name,.ft-h{color:#F4F2EA}
+.ft-note{color:#8F8C7F;border-top-color:#2B2A27}
+.bar-call{background:#1C1C1B;color:var(--yellow)}
+.sl-x{color:#FF8A80}
+.ph{background:#FFF3B0;color:#000}
+.f select,.f input{color-scheme:dark}
+select option{background:#1C1C1B;color:#F4F2EA}
+.add,.ix-row:hover .arr{color:var(--yellow)}
+.ix-row:hover .arr{stroke:var(--yellow)}
+main a:not(.btn):hover{text-decoration-color:var(--yellow)}
+.pc,.tell,.summary,.step{background:var(--white)}
+.price-v{color:var(--yellow)}
+.ticks li::before{background:var(--yellow)}
+.spec,.ix ul,.steps li{border-top-color:var(--yellow)}
+.noimg{background:var(--photo)}
