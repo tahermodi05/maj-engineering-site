@@ -401,3 +401,5 @@ html[lang=ta] h2{letter-spacing:0;font-weight:600}
 .map{filter:grayscale(1) invert(.92) contrast(.9) sepia(.35) hue-rotate(5deg) saturate(1.4)}
 img.pc-img,img.gal-main,img.hero-img{animation:imgin .4s ease both}
 @keyframes imgin{from{opacity:0}to{opacity:1}}
+@media (min-width:800px){.menu-list{width:min(780px,92vw);grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px;grid-auto-rows:56px;align-items:stretch}.menu-list li{display:flex}.menu-list a{flex:1;white-space:nowrap;min-height:0;font-size:1rem;line-height:1.2}.menu-list .ico{flex:none;width:26px;height:26px}}
+@media (min-width:800px){.menu{position:static}.menu-list{left:auto;right:1rem;top:100%;border-top:0;border-radius:0 0 10px 10px}.menu-list li.menu-c{display:none}}
