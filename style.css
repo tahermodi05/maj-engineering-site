@@ -455,3 +455,5 @@ html[data-theme=light] .pc,html[data-theme=light] .tell,html[data-theme=light] .
 .rv-big p{font-size:1.2rem}
 .rv figcaption{margin-top:1rem;font-weight:600;color:var(--ink)}
 .rv figcaption span{display:block;font-weight:400;font-size:.85rem;color:var(--muted)}
+/* v23: Tamil labels are longer */
+[lang=ta].info div,[lang=ta].facts div,.info[lang=ta] div{grid-template-columns:8.5rem 1fr}
