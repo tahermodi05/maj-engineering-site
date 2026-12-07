@@ -443,3 +443,7 @@ html[data-theme=light] .xp-box{background-image:linear-gradient(rgba(0,0,0,.05) 
 html[data-theme=light] .srch::backdrop,html[data-theme=light] .drawer::backdrop{background:rgba(0,0,0,.4)}
 html[data-theme=light] .fab{box-shadow:0 8px 24px rgba(0,0,0,.18)}
 html[data-theme=light] .pc,html[data-theme=light] .tell,html[data-theme=light] .summary,html[data-theme=light] .step{background:var(--white)}
+
+.rv{margin:.6rem 0 0;padding:.2rem 0 .2rem 1rem;border-left:3px solid var(--yellow)}
+.rv p{margin:0;color:var(--ink2)}.rv footer{margin-top:.2rem;font-size:.85rem;color:var(--muted)}
+.rv-l{margin:.7rem 0 0;font-size:.9rem}
