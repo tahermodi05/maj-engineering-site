@@ -130,3 +130,5 @@
   b.addEventListener('click',function(){var n=cur()==='light'?'dark':'light';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('majTheme',n);}catch(e){}paint();});
   paint();
 })();
+
+(function(){var k=document.querySelector('.nav-s kbd');if(k&&/Mac|iPhone|iPad/.test(navigator.platform||navigator.userAgent))k.textContent='\u2318K';if(k&&matchMedia('(pointer:coarse)').matches)k.hidden=true;})();
