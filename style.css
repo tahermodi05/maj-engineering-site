@@ -444,6 +444,14 @@ html[data-theme=light] .srch::backdrop,html[data-theme=light] .drawer::backdrop{
 html[data-theme=light] .fab{box-shadow:0 8px 24px rgba(0,0,0,.18)}
 html[data-theme=light] .pc,html[data-theme=light] .tell,html[data-theme=light] .summary,html[data-theme=light] .step{background:var(--white)}
 
-.rv{margin:.6rem 0 0;padding:.2rem 0 .2rem 1rem;border-left:3px solid var(--yellow)}
-.rv p{margin:0;color:var(--ink2)}.rv footer{margin-top:.2rem;font-size:.85rem;color:var(--muted)}
-.rv-l{margin:.7rem 0 0;font-size:.9rem}
+.revs .lead{display:flex;align-items:baseline;gap:.5rem;flex-wrap:wrap}
+.rv-score{font-size:2.2rem;line-height:1;color:var(--acc)}
+.rv-g{display:grid;gap:16px;margin:1.2rem 0 1.4rem;grid-template-columns:1fr}
+@media (min-width:800px){.rv-g{grid-template-columns:1.6fr 1fr;align-items:stretch}}
+.rv{margin:0;padding:24px 24px 20px;background:var(--white);border:1px solid var(--line);border-radius:12px;position:relative;display:flex;flex-direction:column;justify-content:space-between}
+.rv::before{content:"\201C";position:absolute;top:2px;left:16px;font:800 4rem/1 var(--h);color:var(--acc);opacity:.5}
+.rv blockquote{margin:0;padding-top:1.6rem}
+.rv p{margin:0;font-size:1.1rem;line-height:1.65;color:var(--ink)}
+.rv-big p{font-size:1.2rem}
+.rv figcaption{margin-top:1rem;font-weight:600;color:var(--ink)}
+.rv figcaption span{display:block;font-weight:400;font-size:.85rem;color:var(--muted)}
