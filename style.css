@@ -486,3 +486,17 @@ html[data-theme=light] .pc,html[data-theme=light] .tell,html[data-theme=light] .
 #machines .pc-n{padding:.7rem .8rem 0;font-size:1.05rem}
 #machines .pc-p{padding:.15rem .8rem .8rem}
 #machines .cc .code{display:none}
+
+/* product cards on category pages: same look as home grid; calmer button; menu wraps */
+main .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;justify-content:stretch}
+@media (min-width:700px){main .grid{grid-template-columns:repeat(3,1fr);gap:18px}}
+@media (min-width:1100px){main .grid{grid-template-columns:repeat(4,1fr)}}
+main .grid>li{flex:none;width:auto}
+main .grid .pc{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--white);display:flex;flex-direction:column}
+main .grid .pc-a{flex:1;gap:0}
+main .grid .pc-img{aspect-ratio:4/3;object-fit:cover;width:100%;height:auto;margin:0;border-radius:0}
+main .grid .pc-n{padding:.7rem .8rem .2rem;font-size:1.05rem;line-height:1.25}
+.pc-s{display:block;font:400 .85rem/1.35 var(--b,inherit);color:var(--muted);margin-top:.2rem}
+main .grid .pc-add{align-self:stretch;justify-content:center;margin:.3rem .8rem .8rem;min-height:38px;font-size:.88rem;border-radius:8px}
+.menu-list a{white-space:normal!important;line-height:1.25}
+@media (min-width:800px){.menu-list{grid-auto-rows:minmax(56px,auto)!important}}
