@@ -467,6 +467,10 @@ html[data-theme=light] .pc,html[data-theme=light] .tell,html[data-theme=light] .
 .rv-more summary::-webkit-details-marker{display:none}
 .rv-more[open] summary{display:none}
 @media (max-width:799px){
-#machines .pc-img{aspect-ratio:4/3;object-fit:cover;width:100%;height:auto}
+#machines .pc-img{aspect-ratio:3/2;object-fit:cover;width:100%;height:auto;margin-bottom:.3rem}
+#machines .cc .code{display:none}
+#machines .grid{--gy:1rem}
+#machines .pc-n{font-size:1.05rem}
+.cg-h{margin:1.2rem 0 .6rem}
 .rv{padding:18px 18px 16px}.rv p,.rv-big p{font-size:1rem;line-height:1.55}
 }
