@@ -500,3 +500,5 @@ main .grid .pc-n{padding:.7rem .8rem .2rem;font-size:1.05rem;line-height:1.25}
 main .grid .pc-add{align-self:stretch;justify-content:center;margin:.3rem .8rem .8rem;min-height:38px;font-size:.88rem;border-radius:8px}
 .menu-list a{white-space:normal!important;line-height:1.25}
 @media (min-width:800px){.menu-list{grid-auto-rows:minmax(56px,auto)!important}}
+.pc-s{font-weight:400!important}
+header a[href^="tel:"]{white-space:nowrap}
