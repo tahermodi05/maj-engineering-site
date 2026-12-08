@@ -27,7 +27,7 @@
     if(document.getElementById('slip-form'))return; /* home page: normal link adds it to the list */
     e.preventDefault();var k=b.dataset.add,it=stored(),f=it.filter(function(x){return x.k===k;})[0];
     if(f)f.q+=1;else it.push({k:k,q:1});try{localStorage.setItem('majSlip',JSON.stringify(it));}catch(err){}
-    badge(it.reduce(function(a,x){return a+x.q;},0));b.textContent='Added to list';b.classList.add('done');
+    badge(it.reduce(function(a,x){return a+x.q;},0));b.textContent='Added \u2713';b.classList.add('done');
   });});
   /* v11: live shop status, Chennai time (Mon to Sat, 10 am to 8 pm) */
   var st=document.querySelector('[data-status]');

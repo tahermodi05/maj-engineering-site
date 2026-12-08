@@ -508,3 +508,15 @@ main .grid .pc-add{border:0;background:rgba(255,255,255,.06);min-height:34px;fon
 main .grid .pc-add:hover{background:rgba(255,255,255,.1)}
 html[data-theme=light] main .grid .pc-add{background:rgba(0,0,0,.05)}
 main .grid .pc-n{padding-bottom:.5rem}
+
+/* v24 cards */
+main .grid .pc-img{aspect-ratio:3/2}
+main .grid .pc-add{background:rgba(255,255,255,.09);border:1px solid var(--acc);color:var(--acc)}
+main .grid .pc-add:hover{background:rgba(255,255,255,.14)}
+main .grid .pc-add.done{background:var(--acc);color:#111;border-color:var(--acc)}
+html[data-theme=light] main .grid .pc-add{background:rgba(0,0,0,.04)}
+.pc-s{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pc-help{justify-content:center;padding:1rem;border-style:dashed!important;gap:.9rem}
+.pc-help .pc-n{padding:0 0 .2rem!important}
+.pc-hbtn{display:flex;flex-direction:column;gap:.4rem}
+.pc-help .pc-add{margin:0!important;text-decoration:none}
