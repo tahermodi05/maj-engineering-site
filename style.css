@@ -485,3 +485,4 @@ html[data-theme=light] .pc,html[data-theme=light] .tell,html[data-theme=light] .
 #machines .pc-img,#machines .pc-a>.ph,#machines .pc-a>div:first-child{aspect-ratio:4/3;object-fit:cover;width:100%;height:auto;margin:0;border-radius:0}
 #machines .pc-n{padding:.7rem .8rem 0;font-size:1.05rem}
 #machines .pc-p{padding:.15rem .8rem .8rem}
+#machines .cc .code{display:none}
