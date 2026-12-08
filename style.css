@@ -459,3 +459,14 @@ html[data-theme=light] .pc,html[data-theme=light] .tell,html[data-theme=light] .
 [lang=ta].info div,[lang=ta].facts div,.info[lang=ta] div{grid-template-columns:8.5rem 1fr}
 
 .faq-g{display:grid;gap:1.4rem;margin-top:1.2rem;max-width:46rem}.faq-i h3{font-size:1.05rem;margin:0 0 .3rem}.faq-i p{margin:0;color:var(--ink2)}
+
+/* lighter home */
+.cg-h{font-size:1.05rem;margin:1.8rem 0 .8rem;color:var(--muted);font-weight:600}
+.cg-h:first-of-type{margin-top:1rem}
+.rv-more summary{cursor:pointer;color:var(--acc);font-weight:600;margin-top:.5rem;list-style:none}
+.rv-more summary::-webkit-details-marker{display:none}
+.rv-more[open] summary{display:none}
+@media (max-width:799px){
+#machines .pc-img{aspect-ratio:4/3;object-fit:cover;width:100%;height:auto}
+.rv{padding:18px 18px 16px}.rv p,.rv-big p{font-size:1rem;line-height:1.55}
+}
