@@ -520,3 +520,9 @@ html[data-theme=light] main .grid .pc-add{background:rgba(0,0,0,.04)}
 .pc-help .pc-n{padding:0 0 .2rem!important}
 .pc-hbtn{display:flex;flex-direction:column;gap:.4rem}
 .pc-help .pc-add{margin:0!important;text-decoration:none}
+
+/* v25: no underline on whole card text; title colour shift instead. Same Call/WhatsApp buttons as hero */
+.pc-a:hover .pc-n,main .grid .pc-a:hover .pc-n{text-decoration:none!important}
+.pc-a:hover .pc-s{text-decoration:none!important}
+main .grid .pc-a:hover .pc-n{color:var(--acc)}
+.pc-help .btn{min-height:40px;font-size:.9rem;padding:0 .9rem;text-decoration:none;justify-content:center}
