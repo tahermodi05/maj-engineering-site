@@ -132,3 +132,14 @@
 })();
 
 (function(){var k=document.querySelector('.nav-s kbd');if(k&&/Mac|iPhone|iPad/.test(navigator.platform||navigator.userAgent))k.textContent='\u2318K';if(k&&matchMedia('(pointer:coarse)').matches)k.hidden=true;})();
+
+/* v25: count WhatsApp and call taps as Google Ads enquiries */
+(function(){
+  var WA='AW-18645785407/HcWZCOPXkNIdEL-2gLtF',CALL='AW-18645785407/y_3JCObXkNIdEL-2gLtF';
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[href]');if(!a||typeof gtag!=='function'||a.getAttribute('aria-disabled')==='true')return;
+    var h=a.getAttribute('href');
+    if(h.indexOf('tel:')===0)gtag('event','conversion',{send_to:CALL,value:1,currency:'INR'});
+    else if(h.indexOf('https://wa.me/')===0)gtag('event','conversion',{send_to:WA,value:1,currency:'INR'});
+  },true);
+})();
